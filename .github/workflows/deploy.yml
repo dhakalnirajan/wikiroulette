@@ -33,7 +33,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20" # Using LTS version compatible with Vite 5
+          node-version: "24" # Using LTS version compatible with Vite 5
           cache: "npm" # Caches node_modules for faster installs
 
       - name: Install Dependencies
